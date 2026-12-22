@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+donnees/
+sauvegardes/
+meilleures_runs/
+records_depart.json
+*.log
+*.gba
+*.zip
+*.sav
+*.lnk
